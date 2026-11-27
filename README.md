@@ -8,6 +8,12 @@
 
 [**⚙️The original developer**](https://github.com/monkeymanboy/BeatSaberMarkupLanguage)
 
+## Requirements
+
+Beat Saber: v1.46.0 or newer
+
+BSIPA: v4.3.7 or newer
+
 ### ✅ Works with Beat Saber 1.46.0+
 
-Check the [releases page](https://github.com/TEMPLATER1/BeatSaberMultiplayerMirrorFork/releases/latest) for the latest compatibility information.
+Check the [releases page](https://github.com/TEMPLATER1/BeatSaberMarkupLanguageFork/releases/latest) for the latest compatibility information.
