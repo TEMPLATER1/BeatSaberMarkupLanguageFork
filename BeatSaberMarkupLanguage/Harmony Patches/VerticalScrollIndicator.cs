@@ -10,7 +10,7 @@ namespace BeatSaberMarkupLanguage.Harmony_Patches
     /// <summary>
     /// This patch fixes the handle position calculation in <see cref="VerticalScrollIndicator.RefreshHandle"/>.
     /// </summary>
-    [HarmonyPatch(typeof(VerticalScrollIndicator), nameof(VerticalScrollIndicator.RefreshHandle))]
+   // [HarmonyPatch(typeof(VerticalScrollIndicator), nameof(VerticalScrollIndicator.RefreshHandle))]
     internal class VerticalScrollIndicator_RefreshHandle
     {
         public static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions)
